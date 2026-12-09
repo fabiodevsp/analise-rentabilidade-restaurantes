@@ -11,6 +11,8 @@
   <a href="analise_rentabilidade.ipynb"><img src="https://img.shields.io/badge/Ver_a_análise_no_Jupyter-FFB86B?style=for-the-badge&labelColor=070A12" alt="Ver a análise"></a>
 </p>
 
+<p align="center">🇧🇷 Português · <a href="#-english-summary">🇺🇸 English summary</a></p>
+
 <p align="center"><img src="imagens/dashboard-abertura.jpg" alt="Dashboard: resultado da rede, o prato de R$ 100 e a comanda de um pedido" width="100%"></p>
 
 ---
@@ -96,6 +98,30 @@ O notebook roda do início ao fim com os dados da pasta [`dados/`](dados/) e ger
 ## Sobre os dados
 
 Estudo de caso com dados simulados de uma rede de três restaurantes (vendas, delivery, despesas, extratos, folha, estoque, compras e comprovantes), com os mesmos problemas de uma operação real: comprovantes faltando, venda duplicada, meses sem registro e fontes que precisam ser conciliadas. As unidades aparecem como Unidade A, B e C.
+
+---
+
+## 🇺🇸 English summary
+
+**"Sales are up, but less money is left at the end of the month. Why?"** A case study (simulated data) of a
+three-unit restaurant chain: I reconciled sales, delivery apps, expenses, bank statements, payroll and
+inventory, found where the money was going and answered the owner's and partners' 11 questions.
+
+- **Root cause:** in January 2026 menu prices rose 4%, while food cost rose 14%, payroll 12%, the delivery-app
+  discount went from 2.5% to 12% and the app commission from 21% to 29%. Revenue grew 23.4%, yet the loss widened
+  from −R$ 527k to −R$ 763k (Jan–Nov).
+- **Delivery:** 38% more dishes sold, 29% less money left.
+- **3-month plan:** three actions within management's control add **+R$ 23.3k per month**.
+- **Trust:** 7 cross-source reconciliations match in 69 of 69 unit-months; the dashboard re-computes 23 key
+  figures and checks them against the notebook (**23 of 23 to the cent**); every block is labeled as *fact*,
+  *projection* or *hypothesis*; missing data stays "not reported", never guessed.
+- **Deliverables:** an interactive dashboard with a what-if simulator, a 15-slide partner deck and a
+  reproducible Jupyter notebook. → [Live demo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)
+
+Stack: Python · pandas · matplotlib · Jupyter · plain HTML/CSS/JavaScript. Built with AI assistance (Claude Code),
+with verification rules and human review. *Dashboards and deck are in Portuguese; an English version can be produced on request.*
+
+**Contact:** WhatsApp **+55 11 99420-2038** · fabio_lopes19@hotmail.com
 
 ---
 
