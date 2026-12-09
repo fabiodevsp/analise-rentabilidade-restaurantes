@@ -1,0 +1,484 @@
+﻿id;mes;unidade;categoria;valor;favorecido;comprovante_registrado
+D00001;2025-01;Unidade A;Ingredientes;34926.08;Fornecedor Ingredientes;Sim
+D00002;2025-01;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00003;2025-01;Unidade A;Folha;32000.0;Equipe;Sim
+D00004;2025-01;Unidade A;Energia;5012;Fornecedor Energia;Sim
+D00005;2025-01;Unidade A;Marketing;2396;Fornecedor Marketing;Sim
+D00006;2025-01;Unidade A;Outros;4162;Fornecedor Outros;Sim
+D00007;2025-01;Unidade A;Tributos;5663.32;Fornecedor Tributos;Sim
+D00008;2025-01;Unidade B;Ingredientes;35183.79;Fornecedor Ingredientes;Sim
+D00009;2025-01;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00010;2025-01;Unidade B;Folha;29000.0;Equipe;Sim
+D00011;2025-01;Unidade B;Energia;5270;Fornecedor Energia;Não
+D00012;2025-01;Unidade B;Marketing;3193;Fornecedor Marketing;Sim
+D00013;2025-01;Unidade B;Outros;4407;Fornecedor Outros;Sim
+D00014;2025-01;Unidade B;Tributos;5723.33;Fornecedor Tributos;Sim
+D00015;2025-01;Unidade C;Ingredientes;37395.59;Fornecedor Ingredientes;Sim
+D00016;2025-01;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00017;2025-01;Unidade C;Folha;35000.0;Equipe;Não
+D00018;2025-01;Unidade C;Energia;4941;Fornecedor Energia;Sim
+D00019;2025-01;Unidade C;Marketing;2580;Fornecedor Marketing;Sim
+D00020;2025-01;Unidade C;Outros;2652;Fornecedor Outros;Sim
+D00021;2025-01;Unidade C;Tributos;6076.46;Fornecedor Tributos;Sim
+D00022;2025-02;Unidade A;Ingredientes;30975.48;Fornecedor Ingredientes;Sim
+D00023;2025-02;Unidade A;Aluguel;14500;Fornecedor Aluguel;Não
+D00024;2025-02;Unidade A;Folha;32000.0;Equipe;Sim
+D00025;2025-02;Unidade A;Energia;4591;Fornecedor Energia;Sim
+D00026;2025-02;Unidade A;Marketing;2765;Fornecedor Marketing;Sim
+D00027;2025-02;Unidade A;Outros;2197;Fornecedor Outros;Sim
+D00028;2025-02;Unidade A;Tributos;5019.74;Fornecedor Tributos;Sim
+D00029;2025-02;Unidade B;Ingredientes;31833.5;Fornecedor Ingredientes;Não
+D00030;2025-02;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00031;2025-02;Unidade B;Folha;29000.0;Equipe;Sim
+D00032;2025-02;Unidade B;Energia;5672;Fornecedor Energia;Sim
+D00033;2025-02;Unidade B;Marketing;2090;Fornecedor Marketing;Não
+D00034;2025-02;Unidade B;Outros;3941;Fornecedor Outros;Sim
+D00035;2025-02;Unidade B;Tributos;5196.5;Fornecedor Tributos;Sim
+D00036;2025-02;Unidade C;Ingredientes;37912.05;Fornecedor Ingredientes;Sim
+D00037;2025-02;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00038;2025-02;Unidade C;Folha;35000.0;Equipe;Sim
+D00039;2025-02;Unidade C;Energia;4203;Fornecedor Energia;Não
+D00040;2025-02;Unidade C;Marketing;2321;Fornecedor Marketing;Sim
+D00041;2025-02;Unidade C;Outros;3828;Fornecedor Outros;Sim
+D00042;2025-02;Unidade C;Tributos;6199.09;Fornecedor Tributos;Sim
+D00043;2025-03;Unidade A;Ingredientes;35027.51;Fornecedor Ingredientes;Sim
+D00044;2025-03;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00045;2025-03;Unidade A;Folha;32000.0;Equipe;Sim
+D00046;2025-03;Unidade A;Energia;4306;Fornecedor Energia;Sim
+D00047;2025-03;Unidade A;Marketing;2973;Fornecedor Marketing;Sim
+D00048;2025-03;Unidade A;Outros;3227;Fornecedor Outros;Sim
+D00049;2025-03;Unidade A;Tributos;5664.08;Fornecedor Tributos;Sim
+D00050;2025-03;Unidade B;Ingredientes;38798.01;Fornecedor Ingredientes;Sim
+D00051;2025-03;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00052;2025-03;Unidade B;Folha;29000.0;Equipe;Sim
+D00053;2025-03;Unidade B;Energia;5024;Fornecedor Energia;Sim
+D00054;2025-03;Unidade B;Marketing;2496;Fornecedor Marketing;Sim
+D00055;2025-03;Unidade B;Outros;2280;Fornecedor Outros;Sim
+D00056;2025-03;Unidade B;Tributos;6284.26;Fornecedor Tributos;Sim
+D00057;2025-03;Unidade C;Ingredientes;40906.31;Fornecedor Ingredientes;Sim
+D00058;2025-03;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00059;2025-03;Unidade C;Folha;35000.0;Equipe;Sim
+D00060;2025-03;Unidade C;Energia;5857;Fornecedor Energia;Sim
+D00061;2025-03;Unidade C;Marketing;1679;Fornecedor Marketing;Sim
+D00062;2025-03;Unidade C;Outros;4001;Fornecedor Outros;Sim
+D00063;2025-03;Unidade C;Tributos;6621.67;Fornecedor Tributos;Sim
+D00064;2025-04;Unidade A;Ingredientes;31521.96;Fornecedor Ingredientes;Sim
+D00065;2025-04;Unidade A;Aluguel;14500;Fornecedor Aluguel;Não
+D00066;2025-04;Unidade A;Folha;32000.0;Equipe;Sim
+D00067;2025-04;Unidade A;Energia;3572;Fornecedor Energia;Sim
+D00068;2025-04;Unidade A;Marketing;3473;Fornecedor Marketing;Sim
+D00069;2025-04;Unidade A;Outros;2462;Fornecedor Outros;Sim
+D00070;2025-04;Unidade A;Tributos;5118.04;Fornecedor Tributos;Não
+D00071;2025-04;Unidade B;Ingredientes;35087.54;Fornecedor Ingredientes;Sim
+D00072;2025-04;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00073;2025-04;Unidade B;Folha;29000.0;Equipe;Sim
+D00074;2025-04;Unidade B;Energia;4597;Fornecedor Energia;Sim
+D00075;2025-04;Unidade B;Marketing;3438;Fornecedor Marketing;Sim
+D00076;2025-04;Unidade B;Outros;2675;Fornecedor Outros;Sim
+D00077;2025-04;Unidade B;Tributos;5673.08;Fornecedor Tributos;Sim
+D00078;2025-04;Unidade C;Ingredientes;38595.15;Fornecedor Ingredientes;Sim
+D00079;2025-04;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00080;2025-04;Unidade C;Folha;35000.0;Equipe;Sim
+D00081;2025-04;Unidade C;Energia;3533;Fornecedor Energia;Sim
+D00082;2025-04;Unidade C;Marketing;2026;Fornecedor Marketing;Sim
+D00083;2025-04;Unidade C;Outros;3964;Fornecedor Outros;Sim
+D00084;2025-04;Unidade C;Tributos;6302.9;Fornecedor Tributos;Sim
+D00085;2025-05;Unidade A;Ingredientes;30988.94;Fornecedor Ingredientes;Sim
+D00086;2025-05;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00087;2025-05;Unidade A;Folha;32000.0;Equipe;Sim
+D00088;2025-05;Unidade A;Energia;4538;Fornecedor Energia;Sim
+D00089;2025-05;Unidade A;Marketing;2623;Fornecedor Marketing;Sim
+D00090;2025-05;Unidade A;Outros;2996;Fornecedor Outros;Sim
+D00091;2025-05;Unidade A;Tributos;4997.37;Fornecedor Tributos;Sim
+D00092;2025-05;Unidade B;Ingredientes;37206.18;Fornecedor Ingredientes;Sim
+D00093;2025-05;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00094;2025-05;Unidade B;Folha;29000.0;Equipe;Sim
+D00095;2025-05;Unidade B;Energia;4833;Fornecedor Energia;Não
+D00096;2025-05;Unidade B;Marketing;2517;Fornecedor Marketing;Sim
+D00097;2025-05;Unidade B;Outros;3468;Fornecedor Outros;Sim
+D00098;2025-05;Unidade B;Tributos;6030.83;Fornecedor Tributos;Sim
+D00099;2025-05;Unidade C;Ingredientes;38791.8;Fornecedor Ingredientes;Sim
+D00100;2025-05;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00101;2025-05;Unidade C;Folha;35000.0;Equipe;Sim
+D00102;2025-05;Unidade C;Energia;5320;Fornecedor Energia;Sim
+D00103;2025-05;Unidade C;Marketing;2932;Fornecedor Marketing;Sim
+D00104;2025-05;Unidade C;Outros;2579;Fornecedor Outros;Não
+D00105;2025-05;Unidade C;Tributos;6333.13;Fornecedor Tributos;Sim
+D00106;2025-06;Unidade A;Ingredientes;33045.48;Fornecedor Ingredientes;Sim
+D00107;2025-06;Unidade A;Aluguel;14500;Fornecedor Aluguel;Não
+D00108;2025-06;Unidade A;Folha;32000.0;Equipe;Sim
+D00109;2025-06;Unidade A;Energia;5541;Fornecedor Energia;Sim
+D00110;2025-06;Unidade A;Marketing;3220;Fornecedor Marketing;Sim
+D00111;2025-06;Unidade A;Outros;3050;Fornecedor Outros;Sim
+D00112;2025-06;Unidade A;Tributos;5351.2;Fornecedor Tributos;Sim
+D00113;2025-06;Unidade B;Ingredientes;37933.79;Fornecedor Ingredientes;Sim
+D00114;2025-06;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00115;2025-06;Unidade B;Folha;29000.0;Equipe;Sim
+D00116;2025-06;Unidade B;Energia;4534;Fornecedor Energia;Sim
+D00117;2025-06;Unidade B;Marketing;3067;Fornecedor Marketing;Sim
+D00118;2025-06;Unidade B;Outros;2817;Fornecedor Outros;Sim
+D00119;2025-06;Unidade B;Tributos;6158.91;Fornecedor Tributos;Sim
+D00120;2025-06;Unidade C;Ingredientes;41586.3;Fornecedor Ingredientes;Sim
+D00121;2025-06;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00122;2025-06;Unidade C;Folha;35000.0;Equipe;Sim
+D00123;2025-06;Unidade C;Energia;5669;Fornecedor Energia;Sim
+D00124;2025-06;Unidade C;Marketing;1738;Fornecedor Marketing;Sim
+D00125;2025-06;Unidade C;Outros;2689;Fornecedor Outros;Sim
+D00126;2025-06;Unidade C;Tributos;6778.21;Fornecedor Tributos;Sim
+D00127;2025-07;Unidade A;Ingredientes;32777.42;Fornecedor Ingredientes;Sim
+D00128;2025-07;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00129;2025-07;Unidade A;Folha;32000.0;Equipe;Sim
+D00130;2025-07;Unidade A;Energia;5620;Fornecedor Energia;Sim
+D00131;2025-07;Unidade A;Marketing;2165;Fornecedor Marketing;Sim
+D00132;2025-07;Unidade A;Outros;3841;Fornecedor Outros;Sim
+D00133;2025-07;Unidade A;Tributos;5382.69;Fornecedor Tributos;Sim
+D00134;2025-07;Unidade B;Ingredientes;38328.12;Fornecedor Ingredientes;Sim
+D00135;2025-07;Unidade B;Aluguel;18000;Fornecedor Aluguel;Não
+D00136;2025-07;Unidade B;Folha;29000.0;Equipe;Sim
+D00137;2025-07;Unidade B;Energia;4743;Fornecedor Energia;Não
+D00138;2025-07;Unidade B;Marketing;2969;Fornecedor Marketing;Sim
+D00139;2025-07;Unidade B;Outros;3375;Fornecedor Outros;Sim
+D00140;2025-07;Unidade B;Tributos;6255.49;Fornecedor Tributos;Sim
+D00141;2025-07;Unidade C;Ingredientes;43910.91;Fornecedor Ingredientes;Sim
+D00142;2025-07;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00143;2025-07;Unidade C;Folha;35000.0;Equipe;Sim
+D00144;2025-07;Unidade C;Energia;3816;Fornecedor Energia;Sim
+D00145;2025-07;Unidade C;Marketing;2377;Fornecedor Marketing;Sim
+D00146;2025-07;Unidade C;Outros;3171;Fornecedor Outros;Sim
+D00147;2025-07;Unidade C;Tributos;7121.64;Fornecedor Tributos;Sim
+D00148;2025-08;Unidade A;Ingredientes;34052.54;Fornecedor Ingredientes;Sim
+D00149;2025-08;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00150;2025-08;Unidade A;Folha;32000.0;Equipe;Sim
+D00151;2025-08;Unidade A;Energia;5214;Fornecedor Energia;Sim
+D00152;2025-08;Unidade A;Marketing;3494;Fornecedor Marketing;Sim
+D00153;2025-08;Unidade A;Outros;2476;Fornecedor Outros;Sim
+D00154;2025-08;Unidade A;Tributos;5493.15;Fornecedor Tributos;Sim
+D00155;2025-08;Unidade B;Ingredientes;35573.99;Fornecedor Ingredientes;Sim
+D00156;2025-08;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00157;2025-08;Unidade B;Folha;29000.0;Equipe;Sim
+D00158;2025-08;Unidade B;Energia;5024;Fornecedor Energia;Sim
+D00159;2025-08;Unidade B;Marketing;2386;Fornecedor Marketing;Sim
+D00160;2025-08;Unidade B;Outros;2046;Fornecedor Outros;Sim
+D00161;2025-08;Unidade B;Tributos;5829.42;Fornecedor Tributos;Sim
+D00162;2025-08;Unidade C;Ingredientes;37463.9;Fornecedor Ingredientes;Sim
+D00163;2025-08;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00164;2025-08;Unidade C;Folha;35000.0;Equipe;Sim
+D00165;2025-08;Unidade C;Energia;4695;Fornecedor Energia;Sim
+D00166;2025-08;Unidade C;Marketing;3058;Fornecedor Marketing;Sim
+D00167;2025-08;Unidade C;Outros;2769;Fornecedor Outros;Sim
+D00168;2025-08;Unidade C;Tributos;6092.05;Fornecedor Tributos;Sim
+D00169;2025-09;Unidade A;Ingredientes;31975.29;Fornecedor Ingredientes;Sim
+D00170;2025-09;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00171;2025-09;Unidade A;Folha;32000.0;Equipe;Sim
+D00172;2025-09;Unidade A;Energia;5838;Fornecedor Energia;Sim
+D00173;2025-09;Unidade A;Marketing;1770;Fornecedor Marketing;Sim
+D00174;2025-09;Unidade A;Outros;3014;Fornecedor Outros;Sim
+D00175;2025-09;Unidade A;Tributos;5200.87;Fornecedor Tributos;Sim
+D00176;2025-09;Unidade B;Ingredientes;37695.74;Fornecedor Ingredientes;Sim
+D00177;2025-09;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00178;2025-09;Unidade B;Folha;29000.0;Equipe;Sim
+D00179;2025-09;Unidade B;Energia;4340;Fornecedor Energia;Sim
+D00180;2025-09;Unidade B;Marketing;3451;Fornecedor Marketing;Sim
+D00181;2025-09;Unidade B;Outros;3523;Fornecedor Outros;Sim
+D00182;2025-09;Unidade B;Tributos;6121.64;Fornecedor Tributos;Sim
+D00183;2025-09;Unidade C;Ingredientes;39490.43;Fornecedor Ingredientes;Sim
+D00184;2025-09;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00185;2025-09;Unidade C;Folha;35000.0;Equipe;Sim
+D00186;2025-09;Unidade C;Energia;4695;Fornecedor Energia;Sim
+D00187;2025-09;Unidade C;Marketing;3247;Fornecedor Marketing;Não
+D00188;2025-09;Unidade C;Outros;2324;Fornecedor Outros;Sim
+D00189;2025-09;Unidade C;Tributos;6435.6;Fornecedor Tributos;Sim
+D00190;2025-10;Unidade A;Ingredientes;33478.11;Fornecedor Ingredientes;Sim
+D00191;2025-10;Unidade A;Aluguel;14500;Fornecedor Aluguel;Não
+D00192;2025-10;Unidade A;Folha;32000.0;Equipe;Sim
+D00193;2025-10;Unidade A;Energia;5591;Fornecedor Energia;Não
+D00194;2025-10;Unidade A;Marketing;3093;Fornecedor Marketing;Sim
+D00195;2025-10;Unidade A;Outros;4040;Fornecedor Outros;Não
+D00196;2025-10;Unidade A;Tributos;5434.91;Fornecedor Tributos;Sim
+D00197;2025-10;Unidade B;Ingredientes;35863.79;Fornecedor Ingredientes;Sim
+D00198;2025-10;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00199;2025-10;Unidade B;Folha;29000.0;Equipe;Não
+D00200;2025-10;Unidade B;Energia;3664;Fornecedor Energia;Sim
+D00201;2025-10;Unidade B;Marketing;2620;Fornecedor Marketing;Sim
+D00202;2025-10;Unidade B;Outros;4059;Fornecedor Outros;Sim
+D00203;2025-10;Unidade B;Tributos;5863.64;Fornecedor Tributos;Sim
+D00204;2025-10;Unidade C;Ingredientes;41743.62;Fornecedor Ingredientes;Sim
+D00205;2025-10;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00206;2025-10;Unidade C;Folha;35000.0;Equipe;Sim
+D00207;2025-10;Unidade C;Energia;5242;Fornecedor Energia;Sim
+D00208;2025-10;Unidade C;Marketing;2193;Fornecedor Marketing;Não
+D00209;2025-10;Unidade C;Outros;3539;Fornecedor Outros;Sim
+D00210;2025-10;Unidade C;Tributos;6738.73;Fornecedor Tributos;Sim
+D00211;2025-11;Unidade A;Ingredientes;31483.67;Fornecedor Ingredientes;Não
+D00212;2025-11;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00213;2025-11;Unidade A;Folha;32000.0;Equipe;Não
+D00214;2025-11;Unidade A;Energia;4916;Fornecedor Energia;Não
+D00215;2025-11;Unidade A;Marketing;2135;Fornecedor Marketing;Sim
+D00216;2025-11;Unidade A;Outros;3847;Fornecedor Outros;Sim
+D00217;2025-11;Unidade A;Tributos;5151.18;Fornecedor Tributos;Sim
+D00218;2025-11;Unidade B;Ingredientes;33428.43;Fornecedor Ingredientes;Não
+D00219;2025-11;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00220;2025-11;Unidade B;Folha;29000.0;Equipe;Sim
+D00221;2025-11;Unidade B;Energia;5216;Fornecedor Energia;Não
+D00222;2025-11;Unidade B;Marketing;3493;Fornecedor Marketing;Sim
+D00223;2025-11;Unidade B;Outros;4083;Fornecedor Outros;Sim
+D00224;2025-11;Unidade B;Tributos;5462.67;Fornecedor Tributos;Sim
+D00225;2025-11;Unidade C;Ingredientes;40103.15;Fornecedor Ingredientes;Sim
+D00226;2025-11;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00227;2025-11;Unidade C;Folha;35000.0;Equipe;Sim
+D00228;2025-11;Unidade C;Energia;4348;Fornecedor Energia;Sim
+D00229;2025-11;Unidade C;Marketing;3273;Fornecedor Marketing;Não
+D00230;2025-11;Unidade C;Outros;2767;Fornecedor Outros;Sim
+D00231;2025-11;Unidade C;Tributos;6494.16;Fornecedor Tributos;Sim
+D00232;2025-12;Unidade A;Ingredientes;35736.48;Fornecedor Ingredientes;Sim
+D00233;2025-12;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00234;2025-12;Unidade A;Folha;32000.0;Equipe;Não
+D00235;2025-12;Unidade A;Energia;5202;Fornecedor Energia;Sim
+D00236;2025-12;Unidade A;Marketing;2825;Fornecedor Marketing;Sim
+D00237;2025-12;Unidade A;Outros;4104;Fornecedor Outros;Sim
+D00238;2025-12;Unidade A;Tributos;5825.87;Fornecedor Tributos;Sim
+D00239;2025-12;Unidade B;Ingredientes;43012.53;Fornecedor Ingredientes;Não
+D00240;2025-12;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00241;2025-12;Unidade B;Folha;29000.0;Equipe;Sim
+D00242;2025-12;Unidade B;Energia;4128;Fornecedor Energia;Sim
+D00243;2025-12;Unidade B;Marketing;2281;Fornecedor Marketing;Não
+D00244;2025-12;Unidade B;Outros;4353;Fornecedor Outros;Sim
+D00245;2025-12;Unidade B;Tributos;6981.33;Fornecedor Tributos;Sim
+D00246;2025-12;Unidade C;Ingredientes;44802.05;Fornecedor Ingredientes;Não
+D00247;2025-12;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00248;2025-12;Unidade C;Folha;35000.0;Equipe;Sim
+D00249;2025-12;Unidade C;Energia;3875;Fornecedor Energia;Sim
+D00250;2025-12;Unidade C;Marketing;2261;Fornecedor Marketing;Sim
+D00251;2025-12;Unidade C;Outros;4418;Fornecedor Outros;Sim
+D00252;2025-12;Unidade C;Tributos;7250.54;Fornecedor Tributos;Sim
+D00253;2026-01;Unidade A;Ingredientes;45834.08;Fornecedor Ingredientes;Sim
+D00254;2026-01;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00255;2026-01;Unidade A;Folha;35840.0;Equipe;Sim
+D00256;2026-01;Unidade A;Energia;5158;Fornecedor Energia;Sim
+D00257;2026-01;Unidade A;Marketing;1735;Fornecedor Marketing;Sim
+D00258;2026-01;Unidade A;Outros;2865;Fornecedor Outros;Sim
+D00259;2026-01;Unidade A;Tributos;6211.08;Fornecedor Tributos;Sim
+D00260;2026-01;Unidade B;Ingredientes;61202.0;Fornecedor Ingredientes;Sim
+D00261;2026-01;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00262;2026-01;Unidade B;Folha;32480.0;Equipe;Sim
+D00263;2026-01;Unidade B;Energia;4759;Fornecedor Energia;Sim
+D00264;2026-01;Unidade B;Marketing;2850;Fornecedor Marketing;Não
+D00265;2026-01;Unidade B;Outros;2357;Fornecedor Outros;Não
+D00266;2026-01;Unidade B;Tributos;8300.78;Fornecedor Tributos;Sim
+D00267;2026-01;Unidade C;Ingredientes;57279.63;Fornecedor Ingredientes;Sim
+D00268;2026-01;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00269;2026-01;Unidade C;Folha;39200.0;Equipe;Sim
+D00270;2026-01;Unidade C;Energia;4693;Fornecedor Energia;Sim
+D00271;2026-01;Unidade C;Marketing;1692;Fornecedor Marketing;Sim
+D00272;2026-01;Unidade C;Outros;4384;Fornecedor Outros;Sim
+D00273;2026-01;Unidade C;Tributos;7288.69;Fornecedor Tributos;Sim
+D00274;2026-02;Unidade A;Ingredientes;45814.4;Fornecedor Ingredientes;Sim
+D00275;2026-02;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00276;2026-02;Unidade A;Folha;35840.0;Equipe;Sim
+D00277;2026-02;Unidade A;Energia;3558;Fornecedor Energia;Sim
+D00278;2026-02;Unidade A;Marketing;2116;Fornecedor Marketing;Sim
+D00279;2026-02;Unidade A;Outros;2160;Fornecedor Outros;Sim
+D00280;2026-02;Unidade A;Tributos;6270.95;Fornecedor Tributos;Sim
+D00281;2026-02;Unidade B;Ingredientes;56898.63;Fornecedor Ingredientes;Sim
+D00282;2026-02;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00283;2026-02;Unidade B;Folha;32480.0;Equipe;Sim
+D00284;2026-02;Unidade B;Energia;4766;Fornecedor Energia;Sim
+D00285;2026-02;Unidade B;Marketing;2753;Fornecedor Marketing;Sim
+D00286;2026-02;Unidade B;Outros;4134;Fornecedor Outros;Não
+D00287;2026-02;Unidade B;Tributos;7747.29;Fornecedor Tributos;Sim
+D00288;2026-02;Unidade C;Ingredientes;54627.22;Fornecedor Ingredientes;Sim
+D00289;2026-02;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00290;2026-02;Unidade C;Folha;39200.0;Equipe;Sim
+D00291;2026-02;Unidade C;Energia;5927;Fornecedor Energia;Sim
+D00292;2026-02;Unidade C;Marketing;2658;Fornecedor Marketing;Sim
+D00293;2026-02;Unidade C;Outros;3226;Fornecedor Outros;Sim
+D00294;2026-02;Unidade C;Tributos;7026.79;Fornecedor Tributos;Não
+D00295;2026-03;Unidade A;Ingredientes;48232.08;Fornecedor Ingredientes;Sim
+D00296;2026-03;Unidade A;Aluguel;14500;Fornecedor Aluguel;Não
+D00297;2026-03;Unidade A;Folha;35840.0;Equipe;Sim
+D00298;2026-03;Unidade A;Energia;3882;Fornecedor Energia;Sim
+D00299;2026-03;Unidade A;Marketing;3489;Fornecedor Marketing;Sim
+D00300;2026-03;Unidade A;Outros;2354;Fornecedor Outros;Sim
+D00301;2026-03;Unidade A;Tributos;6584.18;Fornecedor Tributos;Sim
+D00302;2026-03;Unidade B;Ingredientes;56564.53;Fornecedor Ingredientes;Sim
+D00303;2026-03;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00304;2026-03;Unidade B;Folha;32480.0;Equipe;Sim
+D00305;2026-03;Unidade B;Energia;4752;Fornecedor Energia;Sim
+D00306;2026-03;Unidade B;Marketing;2504;Fornecedor Marketing;Sim
+D00307;2026-03;Unidade B;Outros;2620;Fornecedor Outros;Sim
+D00308;2026-03;Unidade B;Tributos;7563.08;Fornecedor Tributos;Sim
+D00309;2026-03;Unidade C;Ingredientes;54843.04;Fornecedor Ingredientes;Não
+D00310;2026-03;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00311;2026-03;Unidade C;Folha;39200.0;Equipe;Sim
+D00312;2026-03;Unidade C;Energia;4294;Fornecedor Energia;Não
+D00313;2026-03;Unidade C;Marketing;3056;Fornecedor Marketing;Sim
+D00314;2026-03;Unidade C;Outros;2607;Fornecedor Outros;Sim
+D00315;2026-03;Unidade C;Tributos;7177.42;Fornecedor Tributos;Não
+D00316;2026-04;Unidade A;Ingredientes;47133.19;Fornecedor Ingredientes;Sim
+D00317;2026-04;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00318;2026-04;Unidade A;Folha;35840.0;Equipe;Sim
+D00319;2026-04;Unidade A;Energia;5671;Fornecedor Energia;Sim
+D00320;2026-04;Unidade A;Marketing;3275;Fornecedor Marketing;Sim
+D00321;2026-04;Unidade A;Outros;2106;Fornecedor Outros;Sim
+D00322;2026-04;Unidade A;Tributos;6418.14;Fornecedor Tributos;Sim
+D00323;2026-04;Unidade B;Ingredientes;63582.11;Fornecedor Ingredientes;Sim
+D00324;2026-04;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00325;2026-04;Unidade B;Folha;32480.0;Equipe;Sim
+D00326;2026-04;Unidade B;Energia;3948;Fornecedor Energia;Sim
+D00327;2026-04;Unidade B;Marketing;1663;Fornecedor Marketing;Sim
+D00328;2026-04;Unidade B;Outros;2933;Fornecedor Outros;Não
+D00329;2026-04;Unidade B;Tributos;8652.04;Fornecedor Tributos;Sim
+D00330;2026-04;Unidade C;Ingredientes;60042.83;Fornecedor Ingredientes;Sim
+D00331;2026-04;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00332;2026-04;Unidade C;Folha;39200.0;Equipe;Sim
+D00333;2026-04;Unidade C;Energia;5511;Fornecedor Energia;Sim
+D00334;2026-04;Unidade C;Marketing;2162;Fornecedor Marketing;Sim
+D00335;2026-04;Unidade C;Outros;2440;Fornecedor Outros;Sim
+D00336;2026-04;Unidade C;Tributos;7702.22;Fornecedor Tributos;Sim
+D00337;2026-05;Unidade A;Ingredientes;42329.32;Fornecedor Ingredientes;Sim
+D00338;2026-05;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00339;2026-05;Unidade A;Folha;35840.0;Equipe;Sim
+D00340;2026-05;Unidade A;Energia;5915;Fornecedor Energia;Sim
+D00341;2026-05;Unidade A;Marketing;3025;Fornecedor Marketing;Sim
+D00342;2026-05;Unidade A;Outros;2303;Fornecedor Outros;Sim
+D00343;2026-05;Unidade A;Tributos;5876.64;Fornecedor Tributos;Sim
+D00344;2026-05;Unidade B;Ingredientes;53517.62;Fornecedor Ingredientes;Não
+D00345;2026-05;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00346;2026-05;Unidade B;Folha;32480.0;Equipe;Sim
+D00347;2026-05;Unidade B;Energia;4716;Fornecedor Energia;Sim
+D00348;2026-05;Unidade B;Marketing;2484;Fornecedor Marketing;Sim
+D00349;2026-05;Unidade B;Outros;2667;Fornecedor Outros;Não
+D00350;2026-05;Unidade B;Tributos;7296.99;Fornecedor Tributos;Sim
+D00351;2026-05;Unidade C;Ingredientes;61271.97;Fornecedor Ingredientes;Sim
+D00352;2026-05;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00353;2026-05;Unidade C;Folha;39200.0;Equipe;Sim
+D00354;2026-05;Unidade C;Energia;4454;Fornecedor Energia;Sim
+D00355;2026-05;Unidade C;Marketing;2527;Fornecedor Marketing;Sim
+D00356;2026-05;Unidade C;Outros;4171;Fornecedor Outros;Sim
+D00357;2026-05;Unidade C;Tributos;7814.8;Fornecedor Tributos;Sim
+D00358;2026-06;Unidade A;Ingredientes;47735.43;Fornecedor Ingredientes;Sim
+D00359;2026-06;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00360;2026-06;Unidade A;Folha;35840.0;Equipe;Sim
+D00361;2026-06;Unidade A;Energia;5090;Fornecedor Energia;Sim
+D00362;2026-06;Unidade A;Marketing;2012;Fornecedor Marketing;Sim
+D00363;2026-06;Unidade A;Outros;3222;Fornecedor Outros;Sim
+D00364;2026-06;Unidade A;Tributos;6569.05;Fornecedor Tributos;Sim
+D00365;2026-06;Unidade B;Ingredientes;55909.75;Fornecedor Ingredientes;Sim
+D00366;2026-06;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00367;2026-06;Unidade B;Folha;32480.0;Equipe;Sim
+D00368;2026-06;Unidade B;Energia;5778;Fornecedor Energia;Não
+D00369;2026-06;Unidade B;Marketing;1549;Fornecedor Marketing;Sim
+D00370;2026-06;Unidade B;Outros;2026;Fornecedor Outros;Sim
+D00371;2026-06;Unidade B;Tributos;7563.44;Fornecedor Tributos;Sim
+D00372;2026-06;Unidade C;Ingredientes;56954.56;Fornecedor Ingredientes;Sim
+D00373;2026-06;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00374;2026-06;Unidade C;Folha;39200.0;Equipe;Sim
+D00375;2026-06;Unidade C;Energia;5038;Fornecedor Energia;Sim
+D00376;2026-06;Unidade C;Marketing;2198;Fornecedor Marketing;Sim
+D00377;2026-06;Unidade C;Outros;3682;Fornecedor Outros;Sim
+D00378;2026-06;Unidade C;Tributos;7308.36;Fornecedor Tributos;Sim
+D00379;2026-07;Unidade A;Ingredientes;48950.91;Fornecedor Ingredientes;Sim
+D00380;2026-07;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00381;2026-07;Unidade A;Folha;35840.0;Equipe;Sim
+D00382;2026-07;Unidade A;Energia;4479;Fornecedor Energia;Sim
+D00383;2026-07;Unidade A;Marketing;1555;Fornecedor Marketing;Não
+D00384;2026-07;Unidade A;Outros;3738;Fornecedor Outros;Sim
+D00385;2026-07;Unidade A;Tributos;6663.9;Fornecedor Tributos;Sim
+D00386;2026-07;Unidade B;Ingredientes;65328.49;Fornecedor Ingredientes;Sim
+D00387;2026-07;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00388;2026-07;Unidade B;Folha;32480.0;Equipe;Sim
+D00389;2026-07;Unidade B;Energia;5695;Fornecedor Energia;Sim
+D00390;2026-07;Unidade B;Marketing;2613;Fornecedor Marketing;Sim
+D00391;2026-07;Unidade B;Outros;3082;Fornecedor Outros;Sim
+D00392;2026-07;Unidade B;Tributos;8819.22;Fornecedor Tributos;Sim
+D00393;2026-07;Unidade C;Ingredientes;61265.97;Fornecedor Ingredientes;Sim
+D00394;2026-07;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00395;2026-07;Unidade C;Folha;39200.0;Equipe;Sim
+D00396;2026-07;Unidade C;Energia;4984;Fornecedor Energia;Não
+D00397;2026-07;Unidade C;Marketing;2565;Fornecedor Marketing;Não
+D00398;2026-07;Unidade C;Outros;4102;Fornecedor Outros;Sim
+D00399;2026-07;Unidade C;Tributos;7821.37;Fornecedor Tributos;Sim
+D00400;2026-08;Unidade A;Ingredientes;48329.73;Fornecedor Ingredientes;Sim
+D00401;2026-08;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00402;2026-08;Unidade A;Folha;35840.0;Equipe;Sim
+D00403;2026-08;Unidade A;Energia;5185;Fornecedor Energia;Não
+D00404;2026-08;Unidade A;Marketing;1914;Fornecedor Marketing;Sim
+D00405;2026-08;Unidade A;Outros;3379;Fornecedor Outros;Sim
+D00406;2026-08;Unidade A;Tributos;6543.86;Fornecedor Tributos;Sim
+D00407;2026-08;Unidade B;Ingredientes;60401.91;Fornecedor Ingredientes;Sim
+D00408;2026-08;Unidade B;Aluguel;18000;Fornecedor Aluguel;Não
+D00409;2026-08;Unidade B;Folha;32480.0;Equipe;Sim
+D00410;2026-08;Unidade B;Energia;4155;Fornecedor Energia;Sim
+D00411;2026-08;Unidade B;Marketing;3450;Fornecedor Marketing;Sim
+D00412;2026-08;Unidade B;Outros;3720;Fornecedor Outros;Sim
+D00413;2026-08;Unidade B;Tributos;8225.87;Fornecedor Tributos;Sim
+D00414;2026-08;Unidade C;Ingredientes;53178.93;Fornecedor Ingredientes;Sim
+D00415;2026-08;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00416;2026-08;Unidade C;Folha;39200.0;Equipe;Sim
+D00417;2026-08;Unidade C;Energia;4081;Fornecedor Energia;Sim
+D00418;2026-08;Unidade C;Marketing;3267;Fornecedor Marketing;Sim
+D00419;2026-08;Unidade C;Outros;2651;Fornecedor Outros;Sim
+D00420;2026-08;Unidade C;Tributos;6964.36;Fornecedor Tributos;Sim
+D00421;2026-09;Unidade A;Ingredientes;45957.2;Fornecedor Ingredientes;Sim
+D00422;2026-09;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00423;2026-09;Unidade A;Folha;35840.0;Equipe;Não
+D00424;2026-09;Unidade A;Energia;5137;Fornecedor Energia;Sim
+D00425;2026-09;Unidade A;Marketing;3147;Fornecedor Marketing;Sim
+D00426;2026-09;Unidade A;Outros;2079;Fornecedor Outros;Sim
+D00427;2026-09;Unidade A;Tributos;6358.77;Fornecedor Tributos;Sim
+D00428;2026-09;Unidade B;Ingredientes;59172.33;Fornecedor Ingredientes;Sim
+D00429;2026-09;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00430;2026-09;Unidade B;Folha;32480.0;Equipe;Sim
+D00431;2026-09;Unidade B;Energia;4785;Fornecedor Energia;Sim
+D00432;2026-09;Unidade B;Marketing;2892;Fornecedor Marketing;Sim
+D00433;2026-09;Unidade B;Outros;2931;Fornecedor Outros;Sim
+D00434;2026-09;Unidade B;Tributos;7984.61;Fornecedor Tributos;Sim
+D00435;2026-09;Unidade C;Ingredientes;63860.58;Fornecedor Ingredientes;Sim
+D00436;2026-09;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00437;2026-09;Unidade C;Folha;39200.0;Equipe;Sim
+D00438;2026-09;Unidade C;Energia;3676;Fornecedor Energia;Não
+D00439;2026-09;Unidade C;Marketing;3140;Fornecedor Marketing;Sim
+D00440;2026-09;Unidade C;Outros;3227;Fornecedor Outros;Sim
+D00441;2026-09;Unidade C;Tributos;8154.83;Fornecedor Tributos;Sim
+D00442;2026-10;Unidade A;Ingredientes;43971.74;Fornecedor Ingredientes;Sim
+D00443;2026-10;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00444;2026-10;Unidade A;Folha;35840.0;Equipe;Sim
+D00445;2026-10;Unidade A;Energia;5092;Fornecedor Energia;Sim
+D00446;2026-10;Unidade A;Marketing;3372;Fornecedor Marketing;Sim
+D00447;2026-10;Unidade A;Outros;4404;Fornecedor Outros;Sim
+D00448;2026-10;Unidade A;Tributos;6050.26;Fornecedor Tributos;Não
+D00449;2026-10;Unidade B;Ingredientes;60098.83;Fornecedor Ingredientes;Sim
+D00450;2026-10;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00451;2026-10;Unidade B;Folha;32480.0;Equipe;Sim
+D00452;2026-10;Unidade B;Energia;5333;Fornecedor Energia;Sim
+D00453;2026-10;Unidade B;Marketing;2248;Fornecedor Marketing;Sim
+D00454;2026-10;Unidade B;Outros;3801;Fornecedor Outros;Sim
+D00455;2026-10;Unidade B;Tributos;8149.88;Fornecedor Tributos;Sim
+D00456;2026-10;Unidade C;Ingredientes;56601.51;Fornecedor Ingredientes;Sim
+D00457;2026-10;Unidade C;Aluguel;12500;Fornecedor Aluguel;Sim
+D00458;2026-10;Unidade C;Folha;39200.0;Equipe;Não
+D00459;2026-10;Unidade C;Energia;4042;Fornecedor Energia;Sim
+D00460;2026-10;Unidade C;Marketing;1915;Fornecedor Marketing;Sim
+D00461;2026-10;Unidade C;Outros;2133;Fornecedor Outros;Sim
+D00462;2026-10;Unidade C;Tributos;7295.24;Fornecedor Tributos;Não
+D00463;2026-11;Unidade A;Ingredientes;45783.38;Fornecedor Ingredientes;Sim
+D00464;2026-11;Unidade A;Aluguel;14500;Fornecedor Aluguel;Sim
+D00465;2026-11;Unidade A;Folha;35840.0;Equipe;Não
+D00466;2026-11;Unidade A;Energia;5737;Fornecedor Energia;Sim
+D00467;2026-11;Unidade A;Marketing;3227;Fornecedor Marketing;Sim
+D00468;2026-11;Unidade A;Outros;3477;Fornecedor Outros;Sim
+D00469;2026-11;Unidade A;Tributos;6327.73;Fornecedor Tributos;Sim
+D00470;2026-11;Unidade B;Ingredientes;59423.09;Fornecedor Ingredientes;Não
+D00471;2026-11;Unidade B;Aluguel;18000;Fornecedor Aluguel;Sim
+D00472;2026-11;Unidade B;Folha;32480.0;Equipe;Não
+D00473;2026-11;Unidade B;Energia;5699;Fornecedor Energia;Não
+D00474;2026-11;Unidade B;Marketing;3411;Fornecedor Marketing;Sim
+D00475;2026-11;Unidade B;Outros;3112;Fornecedor Outros;Não
+D00476;2026-11;Unidade B;Tributos;8142.39;Fornecedor Tributos;Sim
+D00477;2026-11;Unidade C;Ingredientes;52730.12;Fornecedor Ingredientes;Sim
+D00478;2026-11;Unidade C;Aluguel;12500;Fornecedor Aluguel;Não
+D00479;2026-11;Unidade C;Folha;39200.0;Equipe;Sim
+D00480;2026-11;Unidade C;Energia;5189;Fornecedor Energia;Sim
+D00481;2026-11;Unidade C;Marketing;2296;Fornecedor Marketing;Sim
+D00482;2026-11;Unidade C;Outros;2183;Fornecedor Outros;Sim
+D00483;2026-11;Unidade C;Tributos;6810.6;Fornecedor Tributos;Sim

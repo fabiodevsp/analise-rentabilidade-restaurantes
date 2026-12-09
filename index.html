@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vendemos mais. Sobra menos. Por quê? · Estudo de caso · Fabio Lopes</title>
+<meta name="description" content="Diagnóstico de rentabilidade de uma rede de três restaurantes: análise em Python, dashboard interativo e apresentação para os sócios.">
+<meta property="og:title" content="Vendemos mais. Sobra menos. Por quê?">
+<meta property="og:description" content="Diagnóstico de rentabilidade de uma rede de três restaurantes: análise, dashboard interativo e apresentação.">
+<meta property="og:image" content="imagens/dashboard-abertura.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@200;300;400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:dark;--bg:#070A12;--ink:#EEF2FF;--soft:#B4BCD8;--mute:#7D86A8;--fato:#9B8CFF;--ganho:#5CF2B5;--perda:#FF5C7A;--custo:#FFB86B;--line:rgba(238,242,255,.09);}
+  *{box-sizing:border-box;} body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 520px at 50% -180px,rgba(155,140,255,.22),transparent 70%),radial-gradient(700px 500px at 100% 100%,rgba(92,242,181,.07),transparent 70%);}
+  .wrap{position:relative;max-width:1180px;margin:0 auto;padding:56px 28px 70px;}
+  .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--fato);font-weight:600;text-shadow:0 0 14px rgba(155,140,255,.5);}
+  h1{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:clamp(44px,7vw,88px);line-height:1;margin:14px 0 0;text-shadow:0 10px 30px rgba(0,0,0,.7),0 0 30px rgba(155,140,255,.3);} h1 em{color:var(--fato);}
+  .lead{font-size:19px;color:var(--soft);max-width:760px;margin:22px 0 34px;}
+  .acoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+  .card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(32,38,70,.5),rgba(10,13,26,.6));box-shadow:0 34px 70px -34px rgba(0,0,0,.9),0 0 40px -18px var(--c);transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .3s;}
+  .card:hover{transform:translateY(-4px);border-color:var(--c);}
+  .card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);}
+  .card div{padding:18px 20px 20px;} .card b{display:block;font-family:"Bodoni Moda",Georgia,serif;font-size:24px;font-weight:500;} .card span{color:var(--soft);font-size:14px;}
+  .card i{font-style:normal;display:inline-block;margin-top:10px;color:var(--c);font-weight:600;font-size:13px;letter-spacing:.06em;}
+  .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:46px 0 10px;border-top:1px solid var(--line);}
+  .nums div{padding:18px 18px 0 0;} .nums div+div{padding-left:18px;border-left:1px solid var(--line);}
+  .nums b{display:block;font-family:"Jost",sans-serif;font-weight:200;font-size:38px;line-height:1.1;text-shadow:0 0 18px currentColor;} .nums span{color:var(--mute);font-size:13px;}
+  h2{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;font-size:34px;margin:56px 0 14px;}
+  .lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 34px;color:var(--soft);font-size:15px;padding:0;list-style:none;}
+  .lista li{padding-left:20px;position:relative;} .lista li::before{content:"";position:absolute;left:0;top:10px;width:9px;height:1px;background:var(--ganho);box-shadow:0 0 8px var(--ganho);} .lista b{color:var(--ink);}
+  .contato{margin-top:56px;padding:30px;border:1px solid rgba(92,242,181,.3);border-radius:22px;background:linear-gradient(160deg,rgba(92,242,181,.1),rgba(92,242,181,.02));}
+  .contato p{color:var(--soft);max-width:720px;margin:8px 0 18px;} .botoes{display:flex;flex-wrap:wrap;gap:12px;}
+  .botoes a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#070A12;background:var(--ganho);border-radius:99px;padding:11px 20px;font-weight:700;font-size:14px;box-shadow:0 0 24px -4px rgba(92,242,181,.7);}
+  .botoes a.sec{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none;}
+  footer{margin-top:40px;color:var(--mute);font-size:12.5px;}
+  @media (max-width:860px){.acoes,.lista{grid-template-columns:1fr;} .nums{grid-template-columns:1fr 1fr;} .nums div:nth-child(3){border-left:0;padding-left:0;}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">Estudo de caso · Rentabilidade · Rede de três restaurantes</div>
+  <h1>Vendemos mais.<br>Sobra menos. <em>Por quê?</em></h1>
+  <p class="lead">Da planilha bagunçada à decisão: conciliei vendas, aplicativos, despesas, extratos, folha e estoque, encontrei para onde o dinheiro estava indo e entreguei um painel e uma apresentação que o dono e os sócios conseguem usar para decidir.</p>
+
+  <section class="acoes">
+    <a class="card" href="dashboard.html" style="--c:#5CF2B5"><img src="imagens/dashboard-abertura.jpg" alt="Dashboard"><div><b>Dashboard interativo</b><span>Filtros, o prato de R$ 100, comparação justa entre unidades e simulador de decisões.</span><br><i>ABRIR O DASHBOARD →</i></div></a>
+    <a class="card" href="apresentacao.html" style="--c:#9B8CFF"><img src="imagens/apresentacao-capa.jpg" alt="Apresentação"><div><b>Apresentação aos sócios</b><span>15 telas, uma pergunta por tela, com simulador ao vivo. Use as setas do teclado.</span><br><i>ABRIR A APRESENTAÇÃO →</i></div></a>
+    <a class="card" href="https://github.com/fabiodevsp/analise-rentabilidade-restaurantes/blob/main/analise_rentabilidade.ipynb" style="--c:#FFB86B"><img src="imagens/apresentacao-prato.jpg" alt="Análise no Jupyter"><div><b>A análise, passo a passo</b><span>Notebook em Python que roda do início ao fim, com cada conferência explicada.</span><br><i>VER NO GITHUB →</i></div></a>
+  </section>
+
+  <section class="nums">
+    <div><b style="color:#EEF2FF">+23,4%</b><span>receita de 2025 para 2026</span></div>
+    <div><b style="color:#FF8FA3">−R$ 763 mil</b><span>resultado jan–nov/2026</span></div>
+    <div><b style="color:#5CF2B5">+R$ 69,9 mil</b><span>ganho do plano em 3 meses (projeção)</span></div>
+    <div><b style="color:#9B8CFF">23 de 23</b><span>números do painel conferidos com a análise</span></div>
+  </section>
+
+  <h2>O que a análise respondeu</h2>
+  <ul class="lista">
+    <li><b>Por que vender mais e lucrar menos:</b> cinco aumentos de custo ao mesmo tempo, maiores que o reajuste do cardápio.</li>
+    <li><b>Melhor e pior unidade</b> na mesma régua, considerando tamanho, lugares e equipe.</li>
+    <li><b>Quais pratos dão dinheiro</b>, no salão e no delivery.</li>
+    <li><b>O delivery compensa?</b> 38% mais pratos e 29% menos dinheiro.</li>
+    <li><b>Subir 15,5% e perder 10% dos clientes</b> zera o prejuízo? Não, e quanto seria preciso.</li>
+    <li><b>Fechar ou recuperar</b> a unidade mais fraca.</li>
+    <li><b>R$ 958,6 mil sem comprovante:</b> falta de documento, não dinheiro perdido.</li>
+    <li><b>As três decisões de amanhã</b> e a <b>quarta unidade</b>: adiar, com condições claras.</li>
+  </ul>
+
+  <section class="contato">
+    <div class="eyebrow" style="color:#5CF2B5;text-shadow:0 0 14px rgba(92,242,181,.5)">Para a sua empresa</div>
+    <h2 style="margin:8px 0 0">Quer algo assim com os seus números?</h2>
+    <p>Transformo as planilhas do seu negócio em respostas claras: onde o dinheiro está indo, o que fazer e quanto cada decisão vale, com painel e apresentação prontos para a reunião.</p>
+    <div class="botoes"><a href="https://wa.me/5511994202038">WhatsApp · (11) 99420-2038</a><a class="sec" href="mailto:fabio_lopes19@hotmail.com">fabio_lopes19@hotmail.com</a><a class="sec" href="https://github.com/fabiodevsp">Outros projetos no GitHub</a></div>
+  </section>
+
+  <footer>Fabio Lopes · Estudo de caso com dados simulados de uma rede de três restaurantes; as unidades aparecem como A, B e C. Nenhum CPF, dado bancário, chave Pix ou dado de funcionário é exibido.</footer>
+</main>
+</body>
+</html>

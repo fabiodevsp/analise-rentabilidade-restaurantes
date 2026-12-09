@@ -1,0 +1,568 @@
+﻿data;unidade;historico;valor;id_despesa
+2025-01-28;Unidade A;Recebimentos vendas;80468.46;
+2025-01-27;Unidade A;Ingredientes;-34926.08;D00001
+2025-01-27;Unidade A;Aluguel;-14500;D00002
+2025-01-27;Unidade A;Folha;-32000.0;D00003
+2025-01-27;Unidade A;Energia;-5012;D00004
+2025-01-27;Unidade A;Marketing;-2396;D00005
+2025-01-27;Unidade A;Outros;-4162;D00006
+2025-01-27;Unidade A;Tributos;-5663.32;D00007
+2025-01-28;Unidade B;Recebimentos vendas;81667.97;
+2025-01-27;Unidade B;Ingredientes;-35183.79;D00008
+2025-01-27;Unidade B;Aluguel;-18000;D00009
+2025-01-27;Unidade B;Folha;-29000.0;D00010
+2025-01-27;Unidade B;Energia;-5270;D00011
+2025-01-27;Unidade B;Marketing;-3193;D00012
+2025-01-27;Unidade B;Outros;-4407;D00013
+2025-01-27;Unidade B;Tributos;-5723.33;D00014
+2025-01-28;Unidade C;Recebimentos vendas;86218.84;
+2025-01-27;Unidade C;Ingredientes;-37395.59;D00015
+2025-01-27;Unidade C;Aluguel;-12500;D00016
+2025-01-27;Unidade C;Folha;-35000.0;D00017
+2025-01-27;Unidade C;Energia;-4941;D00018
+2025-01-27;Unidade C;Marketing;-2580;D00019
+2025-01-27;Unidade C;Outros;-2652;D00020
+2025-01-27;Unidade C;Tributos;-6076.46;D00021
+2025-02-28;Unidade A;Recebimentos vendas;70804.62;
+2025-02-27;Unidade A;Ingredientes;-30975.48;D00022
+2025-02-27;Unidade A;Aluguel;-14500;D00023
+2025-02-27;Unidade A;Folha;-32000.0;D00024
+2025-02-27;Unidade A;Energia;-4591;D00025
+2025-02-27;Unidade A;Marketing;-2765;D00026
+2025-02-27;Unidade A;Outros;-2197;D00027
+2025-02-27;Unidade A;Tributos;-5019.74;D00028
+2025-02-28;Unidade B;Recebimentos vendas;73394.5;
+2025-02-27;Unidade B;Ingredientes;-31833.5;D00029
+2025-02-27;Unidade B;Aluguel;-18000;D00030
+2025-02-27;Unidade B;Folha;-29000.0;D00031
+2025-02-27;Unidade B;Energia;-5672;D00032
+2025-02-27;Unidade B;Marketing;-2090;D00033
+2025-02-27;Unidade B;Outros;-3941;D00034
+2025-02-27;Unidade B;Tributos;-5196.5;D00035
+2025-02-28;Unidade C;Recebimentos vendas;88037.88;
+2025-02-27;Unidade C;Ingredientes;-37912.05;D00036
+2025-02-27;Unidade C;Aluguel;-12500;D00037
+2025-02-27;Unidade C;Folha;-35000.0;D00038
+2025-02-27;Unidade C;Energia;-4203;D00039
+2025-02-27;Unidade C;Marketing;-2321;D00040
+2025-02-27;Unidade C;Outros;-3828;D00041
+2025-02-27;Unidade C;Tributos;-6199.09;D00042
+2025-03-28;Unidade A;Recebimentos vendas;80836.21;
+2025-03-27;Unidade A;Ingredientes;-35027.51;D00043
+2025-03-27;Unidade A;Aluguel;-14500;D00044
+2025-03-27;Unidade A;Folha;-32000.0;D00045
+2025-03-27;Unidade A;Energia;-4306;D00046
+2025-03-27;Unidade A;Marketing;-2973;D00047
+2025-03-27;Unidade A;Outros;-3227;D00048
+2025-03-27;Unidade A;Tributos;-5664.08;D00049
+2025-03-28;Unidade B;Recebimentos vendas;88945.12;
+2025-03-27;Unidade B;Ingredientes;-38798.01;D00050
+2025-03-27;Unidade B;Aluguel;-18000;D00051
+2025-03-27;Unidade B;Folha;-29000.0;D00052
+2025-03-27;Unidade B;Energia;-5024;D00053
+2025-03-27;Unidade B;Marketing;-2496;D00054
+2025-03-27;Unidade B;Outros;-2280;D00055
+2025-03-27;Unidade B;Tributos;-6284.26;D00056
+2025-03-28;Unidade C;Recebimentos vendas;94814.16;
+2025-03-27;Unidade C;Ingredientes;-40906.31;D00057
+2025-03-27;Unidade C;Aluguel;-12500;D00058
+2025-03-27;Unidade C;Folha;-35000.0;D00059
+2025-03-27;Unidade C;Energia;-5857;D00060
+2025-03-27;Unidade C;Marketing;-1679;D00061
+2025-03-27;Unidade C;Outros;-4001;D00062
+2025-03-27;Unidade C;Tributos;-6621.67;D00063
+2025-04-28;Unidade A;Recebimentos vendas;73228.01;
+2025-04-27;Unidade A;Ingredientes;-31521.96;D00064
+2025-04-27;Unidade A;Aluguel;-14500;D00065
+2025-04-27;Unidade A;Folha;-32000.0;D00066
+2025-04-27;Unidade A;Energia;-3572;D00067
+2025-04-27;Unidade A;Marketing;-3473;D00068
+2025-04-27;Unidade A;Outros;-2462;D00069
+2025-04-27;Unidade A;Tributos;-5118.04;D00070
+2025-04-25;Unidade A;PIX gerente;-1519;
+2025-04-28;Unidade B;Recebimentos vendas;80589.93;
+2025-04-27;Unidade B;Ingredientes;-35087.54;D00071
+2025-04-27;Unidade B;Aluguel;-18000;D00072
+2025-04-27;Unidade B;Folha;-29000.0;D00073
+2025-04-27;Unidade B;Energia;-4597;D00074
+2025-04-27;Unidade B;Marketing;-3438;D00075
+2025-04-27;Unidade B;Outros;-2675;D00076
+2025-04-27;Unidade B;Tributos;-5673.08;D00077
+2025-04-25;Unidade B;PIX gerente;-1412;
+2025-04-28;Unidade C;Recebimentos vendas;89428.55;
+2025-04-27;Unidade C;Ingredientes;-38595.15;D00078
+2025-04-27;Unidade C;Aluguel;-12500;D00079
+2025-04-27;Unidade C;Folha;-35000.0;D00080
+2025-04-27;Unidade C;Energia;-3533;D00081
+2025-04-27;Unidade C;Marketing;-2026;D00082
+2025-04-27;Unidade C;Outros;-3964;D00083
+2025-04-27;Unidade C;Tributos;-6302.9;D00084
+2025-04-25;Unidade C;PIX gerente;-477;
+2025-05-28;Unidade A;Recebimentos vendas;70909.07;
+2025-05-27;Unidade A;Ingredientes;-30988.94;D00085
+2025-05-27;Unidade A;Aluguel;-14500;D00086
+2025-05-27;Unidade A;Folha;-32000.0;D00087
+2025-05-27;Unidade A;Energia;-4538;D00088
+2025-05-27;Unidade A;Marketing;-2623;D00089
+2025-05-27;Unidade A;Outros;-2996;D00090
+2025-05-27;Unidade A;Tributos;-4997.37;D00091
+2025-05-28;Unidade B;Recebimentos vendas;85805.93;
+2025-05-27;Unidade B;Ingredientes;-37206.18;D00092
+2025-05-27;Unidade B;Aluguel;-18000;D00093
+2025-05-27;Unidade B;Folha;-29000.0;D00094
+2025-05-27;Unidade B;Energia;-4833;D00095
+2025-05-27;Unidade B;Marketing;-2517;D00096
+2025-05-27;Unidade B;Outros;-3468;D00097
+2025-05-27;Unidade B;Tributos;-6030.83;D00098
+2025-05-28;Unidade C;Recebimentos vendas;89503.59;
+2025-05-27;Unidade C;Ingredientes;-38791.8;D00099
+2025-05-27;Unidade C;Aluguel;-12500;D00100
+2025-05-27;Unidade C;Folha;-35000.0;D00101
+2025-05-27;Unidade C;Energia;-5320;D00102
+2025-05-27;Unidade C;Marketing;-2932;D00103
+2025-05-27;Unidade C;Outros;-2579;D00104
+2025-05-27;Unidade C;Tributos;-6333.13;D00105
+2025-06-28;Unidade A;Recebimentos vendas;76354.14;
+2025-06-27;Unidade A;Ingredientes;-33045.48;D00106
+2025-06-27;Unidade A;Aluguel;-14500;D00107
+2025-06-27;Unidade A;Folha;-32000.0;D00108
+2025-06-27;Unidade A;Energia;-5541;D00109
+2025-06-27;Unidade A;Marketing;-3220;D00110
+2025-06-27;Unidade A;Outros;-3050;D00111
+2025-06-27;Unidade A;Tributos;-5351.2;D00112
+2025-06-28;Unidade B;Recebimentos vendas;88384.1;
+2025-06-27;Unidade B;Ingredientes;-37933.79;D00113
+2025-06-27;Unidade B;Aluguel;-18000;D00114
+2025-06-27;Unidade B;Folha;-29000.0;D00115
+2025-06-27;Unidade B;Energia;-4534;D00116
+2025-06-27;Unidade B;Marketing;-3067;D00117
+2025-06-27;Unidade B;Outros;-2817;D00118
+2025-06-27;Unidade B;Tributos;-6158.91;D00119
+2025-06-28;Unidade C;Recebimentos vendas;96904.03;
+2025-06-27;Unidade C;Ingredientes;-41586.3;D00120
+2025-06-27;Unidade C;Aluguel;-12500;D00121
+2025-06-27;Unidade C;Folha;-35000.0;D00122
+2025-06-27;Unidade C;Energia;-5669;D00123
+2025-06-27;Unidade C;Marketing;-1738;D00124
+2025-06-27;Unidade C;Outros;-2689;D00125
+2025-06-27;Unidade C;Tributos;-6778.21;D00126
+2025-07-28;Unidade A;Recebimentos vendas;77067.41;
+2025-07-27;Unidade A;Ingredientes;-32777.42;D00127
+2025-07-27;Unidade A;Aluguel;-14500;D00128
+2025-07-27;Unidade A;Folha;-32000.0;D00129
+2025-07-27;Unidade A;Energia;-5620;D00130
+2025-07-27;Unidade A;Marketing;-2165;D00131
+2025-07-27;Unidade A;Outros;-3841;D00132
+2025-07-27;Unidade A;Tributos;-5382.69;D00133
+2025-07-28;Unidade B;Recebimentos vendas;89529.9;
+2025-07-27;Unidade B;Ingredientes;-38328.12;D00134
+2025-07-27;Unidade B;Aluguel;-18000;D00135
+2025-07-27;Unidade B;Folha;-29000.0;D00136
+2025-07-27;Unidade B;Energia;-4743;D00137
+2025-07-27;Unidade B;Marketing;-2969;D00138
+2025-07-27;Unidade B;Outros;-3375;D00139
+2025-07-27;Unidade B;Tributos;-6255.49;D00140
+2025-07-28;Unidade C;Recebimentos vendas;102000.61;
+2025-07-27;Unidade C;Ingredientes;-43910.91;D00141
+2025-07-27;Unidade C;Aluguel;-12500;D00142
+2025-07-27;Unidade C;Folha;-35000.0;D00143
+2025-07-27;Unidade C;Energia;-3816;D00144
+2025-07-27;Unidade C;Marketing;-2377;D00145
+2025-07-27;Unidade C;Outros;-3171;D00146
+2025-07-27;Unidade C;Tributos;-7121.64;D00147
+2025-08-28;Unidade A;Recebimentos vendas;78416.9;
+2025-08-27;Unidade A;Ingredientes;-34052.54;D00148
+2025-08-27;Unidade A;Aluguel;-14500;D00149
+2025-08-27;Unidade A;Folha;-32000.0;D00150
+2025-08-27;Unidade A;Energia;-5214;D00151
+2025-08-27;Unidade A;Marketing;-3494;D00152
+2025-08-27;Unidade A;Outros;-2476;D00153
+2025-08-27;Unidade A;Tributos;-5493.15;D00154
+2025-08-25;Unidade A;PIX gerente;-424;
+2025-08-28;Unidade B;Recebimentos vendas;83121.99;
+2025-08-27;Unidade B;Ingredientes;-35573.99;D00155
+2025-08-27;Unidade B;Aluguel;-18000;D00156
+2025-08-27;Unidade B;Folha;-29000.0;D00157
+2025-08-27;Unidade B;Energia;-5024;D00158
+2025-08-27;Unidade B;Marketing;-2386;D00159
+2025-08-27;Unidade B;Outros;-2046;D00160
+2025-08-27;Unidade B;Tributos;-5829.42;D00161
+2025-08-25;Unidade B;PIX gerente;-1790;
+2025-08-28;Unidade C;Recebimentos vendas;87121.66;
+2025-08-27;Unidade C;Ingredientes;-37463.9;D00162
+2025-08-27;Unidade C;Aluguel;-12500;D00163
+2025-08-27;Unidade C;Folha;-35000.0;D00164
+2025-08-27;Unidade C;Energia;-4695;D00165
+2025-08-27;Unidade C;Marketing;-3058;D00166
+2025-08-27;Unidade C;Outros;-2769;D00167
+2025-08-27;Unidade C;Tributos;-6092.05;D00168
+2025-08-25;Unidade C;PIX gerente;-663;
+2025-09-28;Unidade A;Recebimentos vendas;73711.77;
+2025-09-27;Unidade A;Ingredientes;-31975.29;D00169
+2025-09-27;Unidade A;Aluguel;-14500;D00170
+2025-09-27;Unidade A;Folha;-32000.0;D00171
+2025-09-27;Unidade A;Energia;-5838;D00172
+2025-09-27;Unidade A;Marketing;-1770;D00173
+2025-09-27;Unidade A;Outros;-3014;D00174
+2025-09-27;Unidade A;Tributos;-5200.87;D00175
+2025-09-28;Unidade B;Recebimentos vendas;87476.03;
+2025-09-27;Unidade B;Ingredientes;-37695.74;D00176
+2025-09-27;Unidade B;Aluguel;-18000;D00177
+2025-09-27;Unidade B;Folha;-29000.0;D00178
+2025-09-27;Unidade B;Energia;-4340;D00179
+2025-09-27;Unidade B;Marketing;-3451;D00180
+2025-09-27;Unidade B;Outros;-3523;D00181
+2025-09-27;Unidade B;Tributos;-6121.64;D00182
+2025-09-28;Unidade C;Recebimentos vendas;92689.07;
+2025-09-27;Unidade C;Ingredientes;-39490.43;D00183
+2025-09-27;Unidade C;Aluguel;-12500;D00184
+2025-09-27;Unidade C;Folha;-35000.0;D00185
+2025-09-27;Unidade C;Energia;-4695;D00186
+2025-09-27;Unidade C;Marketing;-3247;D00187
+2025-09-27;Unidade C;Outros;-2324;D00188
+2025-09-27;Unidade C;Tributos;-6435.6;D00189
+2025-10-28;Unidade A;Recebimentos vendas;78581.27;
+2025-10-27;Unidade A;Ingredientes;-33478.11;D00190
+2025-10-27;Unidade A;Aluguel;-14500;D00191
+2025-10-27;Unidade A;Folha;-32000.0;D00192
+2025-10-27;Unidade A;Energia;-5591;D00193
+2025-10-27;Unidade A;Marketing;-3093;D00194
+2025-10-27;Unidade A;Outros;-4040;D00195
+2025-10-27;Unidade A;Tributos;-5434.91;D00196
+2025-10-28;Unidade B;Recebimentos vendas;83632.52;
+2025-10-27;Unidade B;Ingredientes;-35863.79;D00197
+2025-10-27;Unidade B;Aluguel;-18000;D00198
+2025-10-27;Unidade B;Folha;-29000.0;D00199
+2025-10-27;Unidade B;Energia;-3664;D00200
+2025-10-27;Unidade B;Marketing;-2620;D00201
+2025-10-27;Unidade B;Outros;-4059;D00202
+2025-10-27;Unidade B;Tributos;-5863.64;D00203
+2025-10-28;Unidade C;Recebimentos vendas;96255.25;
+2025-10-27;Unidade C;Ingredientes;-41743.62;D00204
+2025-10-27;Unidade C;Aluguel;-12500;D00205
+2025-10-27;Unidade C;Folha;-35000.0;D00206
+2025-10-27;Unidade C;Energia;-5242;D00207
+2025-10-27;Unidade C;Marketing;-2193;D00208
+2025-10-27;Unidade C;Outros;-3539;D00209
+2025-10-27;Unidade C;Tributos;-6738.73;D00210
+2025-11-28;Unidade A;Recebimentos vendas;73432.23;
+2025-11-27;Unidade A;Ingredientes;-31483.67;D00211
+2025-11-27;Unidade A;Aluguel;-14500;D00212
+2025-11-27;Unidade A;Folha;-32000.0;D00213
+2025-11-27;Unidade A;Energia;-4916;D00214
+2025-11-27;Unidade A;Marketing;-2135;D00215
+2025-11-27;Unidade A;Outros;-3847;D00216
+2025-11-27;Unidade A;Tributos;-5151.18;D00217
+2025-11-28;Unidade B;Recebimentos vendas;77844.75;
+2025-11-27;Unidade B;Ingredientes;-33428.43;D00218
+2025-11-27;Unidade B;Aluguel;-18000;D00219
+2025-11-27;Unidade B;Folha;-29000.0;D00220
+2025-11-27;Unidade B;Energia;-5216;D00221
+2025-11-27;Unidade B;Marketing;-3493;D00222
+2025-11-27;Unidade B;Outros;-4083;D00223
+2025-11-27;Unidade B;Tributos;-5462.67;D00224
+2025-11-28;Unidade C;Recebimentos vendas;92135.01;
+2025-11-27;Unidade C;Ingredientes;-40103.15;D00225
+2025-11-27;Unidade C;Aluguel;-12500;D00226
+2025-11-27;Unidade C;Folha;-35000.0;D00227
+2025-11-27;Unidade C;Energia;-4348;D00228
+2025-11-27;Unidade C;Marketing;-3273;D00229
+2025-11-27;Unidade C;Outros;-2767;D00230
+2025-11-27;Unidade C;Tributos;-6494.16;D00231
+2025-12-28;Unidade A;Recebimentos vendas;82780.74;
+2025-12-27;Unidade A;Ingredientes;-35736.48;D00232
+2025-12-27;Unidade A;Aluguel;-14500;D00233
+2025-12-27;Unidade A;Folha;-32000.0;D00234
+2025-12-27;Unidade A;Energia;-5202;D00235
+2025-12-27;Unidade A;Marketing;-2825;D00236
+2025-12-27;Unidade A;Outros;-4104;D00237
+2025-12-27;Unidade A;Tributos;-5825.87;D00238
+2025-12-25;Unidade A;PIX gerente;-848;
+2025-12-28;Unidade B;Recebimentos vendas;99793.45;
+2025-12-27;Unidade B;Ingredientes;-43012.53;D00239
+2025-12-27;Unidade B;Aluguel;-18000;D00240
+2025-12-27;Unidade B;Folha;-29000.0;D00241
+2025-12-27;Unidade B;Energia;-4128;D00242
+2025-12-27;Unidade B;Marketing;-2281;D00243
+2025-12-27;Unidade B;Outros;-4353;D00244
+2025-12-27;Unidade B;Tributos;-6981.33;D00245
+2025-12-25;Unidade B;PIX gerente;-784;
+2025-12-28;Unidade C;Recebimentos vendas;102318.14;
+2025-12-27;Unidade C;Ingredientes;-44802.05;D00246
+2025-12-27;Unidade C;Aluguel;-12500;D00247
+2025-12-27;Unidade C;Folha;-35000.0;D00248
+2025-12-27;Unidade C;Energia;-3875;D00249
+2025-12-27;Unidade C;Marketing;-2261;D00250
+2025-12-27;Unidade C;Outros;-4418;D00251
+2025-12-27;Unidade C;Tributos;-7250.54;D00252
+2025-12-25;Unidade C;PIX gerente;-630;
+2026-01-28;Unidade A;Recebimentos vendas;86124.37;
+2026-01-27;Unidade A;Ingredientes;-45834.08;D00253
+2026-01-27;Unidade A;Aluguel;-14500;D00254
+2026-01-27;Unidade A;Folha;-35840.0;D00255
+2026-01-27;Unidade A;Energia;-5158;D00256
+2026-01-27;Unidade A;Marketing;-1735;D00257
+2026-01-27;Unidade A;Outros;-2865;D00258
+2026-01-27;Unidade A;Tributos;-6211.08;D00259
+2026-01-28;Unidade B;Recebimentos vendas;113088.36;
+2026-01-27;Unidade B;Ingredientes;-61202.0;D00260
+2026-01-27;Unidade B;Aluguel;-18000;D00261
+2026-01-27;Unidade B;Folha;-32480.0;D00262
+2026-01-27;Unidade B;Energia;-4759;D00263
+2026-01-27;Unidade B;Marketing;-2850;D00264
+2026-01-27;Unidade B;Outros;-2357;D00265
+2026-01-27;Unidade B;Tributos;-8300.78;D00266
+2026-01-28;Unidade C;Recebimentos vendas;100999.51;
+2026-01-27;Unidade C;Ingredientes;-57279.63;D00267
+2026-01-27;Unidade C;Aluguel;-12500;D00268
+2026-01-27;Unidade C;Folha;-39200.0;D00269
+2026-01-27;Unidade C;Energia;-4693;D00270
+2026-01-27;Unidade C;Marketing;-1692;D00271
+2026-01-27;Unidade C;Outros;-4384;D00272
+2026-01-27;Unidade C;Tributos;-7288.69;D00273
+2026-02-28;Unidade A;Recebimentos vendas;88021.64;
+2026-02-27;Unidade A;Ingredientes;-45814.4;D00274
+2026-02-27;Unidade A;Aluguel;-14500;D00275
+2026-02-27;Unidade A;Folha;-35840.0;D00276
+2026-02-27;Unidade A;Energia;-3558;D00277
+2026-02-27;Unidade A;Marketing;-2116;D00278
+2026-02-27;Unidade A;Outros;-2160;D00279
+2026-02-27;Unidade A;Tributos;-6270.95;D00280
+2026-02-28;Unidade B;Recebimentos vendas;104007.21;
+2026-02-27;Unidade B;Ingredientes;-56898.63;D00281
+2026-02-27;Unidade B;Aluguel;-18000;D00282
+2026-02-27;Unidade B;Folha;-32480.0;D00283
+2026-02-27;Unidade B;Energia;-4766;D00284
+2026-02-27;Unidade B;Marketing;-2753;D00285
+2026-02-27;Unidade B;Outros;-4134;D00286
+2026-02-27;Unidade B;Tributos;-7747.29;D00287
+2026-02-28;Unidade C;Recebimentos vendas;97342.23;
+2026-02-27;Unidade C;Ingredientes;-54627.22;D00288
+2026-02-27;Unidade C;Aluguel;-12500;D00289
+2026-02-27;Unidade C;Folha;-39200.0;D00290
+2026-02-27;Unidade C;Energia;-5927;D00291
+2026-02-27;Unidade C;Marketing;-2658;D00292
+2026-02-27;Unidade C;Outros;-3226;D00293
+2026-02-27;Unidade C;Tributos;-7026.79;D00294
+2026-03-28;Unidade A;Recebimentos vendas;92277.56;
+2026-03-27;Unidade A;Ingredientes;-48232.08;D00295
+2026-03-27;Unidade A;Aluguel;-14500;D00296
+2026-03-27;Unidade A;Folha;-35840.0;D00297
+2026-03-27;Unidade A;Energia;-3882;D00298
+2026-03-27;Unidade A;Marketing;-3489;D00299
+2026-03-27;Unidade A;Outros;-2354;D00300
+2026-03-27;Unidade A;Tributos;-6584.18;D00301
+2026-03-28;Unidade B;Recebimentos vendas;102325.58;
+2026-03-27;Unidade B;Ingredientes;-56564.53;D00302
+2026-03-27;Unidade B;Aluguel;-18000;D00303
+2026-03-27;Unidade B;Folha;-32480.0;D00304
+2026-03-27;Unidade B;Energia;-4752;D00305
+2026-03-27;Unidade B;Marketing;-2504;D00306
+2026-03-27;Unidade B;Outros;-2620;D00307
+2026-03-27;Unidade B;Tributos;-7563.08;D00308
+2026-03-28;Unidade C;Recebimentos vendas;100273.49;
+2026-03-27;Unidade C;Ingredientes;-54843.04;D00309
+2026-03-27;Unidade C;Aluguel;-12500;D00310
+2026-03-27;Unidade C;Folha;-39200.0;D00311
+2026-03-27;Unidade C;Energia;-4294;D00312
+2026-03-27;Unidade C;Marketing;-3056;D00313
+2026-03-27;Unidade C;Outros;-2607;D00314
+2026-03-27;Unidade C;Tributos;-7177.42;D00315
+2026-04-28;Unidade A;Recebimentos vendas;89799.07;
+2026-04-27;Unidade A;Ingredientes;-47133.19;D00316
+2026-04-27;Unidade A;Aluguel;-14500;D00317
+2026-04-27;Unidade A;Folha;-35840.0;D00318
+2026-04-27;Unidade A;Energia;-5671;D00319
+2026-04-27;Unidade A;Marketing;-3275;D00320
+2026-04-27;Unidade A;Outros;-2106;D00321
+2026-04-27;Unidade A;Tributos;-6418.14;D00322
+2026-04-25;Unidade A;PIX gerente;-1608;
+2026-04-28;Unidade B;Recebimentos vendas;118112.02;
+2026-04-27;Unidade B;Ingredientes;-63582.11;D00323
+2026-04-27;Unidade B;Aluguel;-18000;D00324
+2026-04-27;Unidade B;Folha;-32480.0;D00325
+2026-04-27;Unidade B;Energia;-3948;D00326
+2026-04-27;Unidade B;Marketing;-1663;D00327
+2026-04-27;Unidade B;Outros;-2933;D00328
+2026-04-27;Unidade B;Tributos;-8652.04;D00329
+2026-04-25;Unidade B;PIX gerente;-441;
+2026-04-28;Unidade C;Recebimentos vendas;106250.51;
+2026-04-27;Unidade C;Ingredientes;-60042.83;D00330
+2026-04-27;Unidade C;Aluguel;-12500;D00331
+2026-04-27;Unidade C;Folha;-39200.0;D00332
+2026-04-27;Unidade C;Energia;-5511;D00333
+2026-04-27;Unidade C;Marketing;-2162;D00334
+2026-04-27;Unidade C;Outros;-2440;D00335
+2026-04-27;Unidade C;Tributos;-7702.22;D00336
+2026-04-25;Unidade C;PIX gerente;-597;
+2026-05-28;Unidade A;Recebimentos vendas;81969.84;
+2026-05-27;Unidade A;Ingredientes;-42329.32;D00337
+2026-05-27;Unidade A;Aluguel;-14500;D00338
+2026-05-27;Unidade A;Folha;-35840.0;D00339
+2026-05-27;Unidade A;Energia;-5915;D00340
+2026-05-27;Unidade A;Marketing;-3025;D00341
+2026-05-27;Unidade A;Outros;-2303;D00342
+2026-05-27;Unidade A;Tributos;-5876.64;D00343
+2026-05-28;Unidade B;Recebimentos vendas;97585.89;
+2026-05-27;Unidade B;Ingredientes;-53517.62;D00344
+2026-05-27;Unidade B;Aluguel;-18000;D00345
+2026-05-27;Unidade B;Folha;-32480.0;D00346
+2026-05-27;Unidade B;Energia;-4716;D00347
+2026-05-27;Unidade B;Marketing;-2484;D00348
+2026-05-27;Unidade B;Outros;-2667;D00349
+2026-05-27;Unidade B;Tributos;-7296.99;D00350
+2026-05-28;Unidade C;Recebimentos vendas;109562.79;
+2026-05-27;Unidade C;Ingredientes;-61271.97;D00351
+2026-05-27;Unidade C;Aluguel;-12500;D00352
+2026-05-27;Unidade C;Folha;-39200.0;D00353
+2026-05-27;Unidade C;Energia;-4454;D00354
+2026-05-27;Unidade C;Marketing;-2527;D00355
+2026-05-27;Unidade C;Outros;-4171;D00356
+2026-05-27;Unidade C;Tributos;-7814.8;D00357
+2026-06-28;Unidade A;Recebimentos vendas;91650.89;
+2026-06-27;Unidade A;Ingredientes;-47735.43;D00358
+2026-06-27;Unidade A;Aluguel;-14500;D00359
+2026-06-27;Unidade A;Folha;-35840.0;D00360
+2026-06-27;Unidade A;Energia;-5090;D00361
+2026-06-27;Unidade A;Marketing;-2012;D00362
+2026-06-27;Unidade A;Outros;-3222;D00363
+2026-06-27;Unidade A;Tributos;-6569.05;D00364
+2026-06-28;Unidade B;Recebimentos vendas;100167.0;
+2026-06-27;Unidade B;Ingredientes;-55909.75;D00365
+2026-06-27;Unidade B;Aluguel;-18000;D00366
+2026-06-27;Unidade B;Folha;-32480.0;D00367
+2026-06-27;Unidade B;Energia;-5778;D00368
+2026-06-27;Unidade B;Marketing;-1549;D00369
+2026-06-27;Unidade B;Outros;-2026;D00370
+2026-06-27;Unidade B;Tributos;-7563.44;D00371
+2026-06-28;Unidade C;Recebimentos vendas;100306.3;
+2026-06-27;Unidade C;Ingredientes;-56954.56;D00372
+2026-06-27;Unidade C;Aluguel;-12500;D00373
+2026-06-27;Unidade C;Folha;-39200.0;D00374
+2026-06-27;Unidade C;Energia;-5038;D00375
+2026-06-27;Unidade C;Marketing;-2198;D00376
+2026-06-27;Unidade C;Outros;-3682;D00377
+2026-06-27;Unidade C;Tributos;-7308.36;D00378
+2026-07-28;Unidade A;Recebimentos vendas;91116.72;
+2026-07-27;Unidade A;Ingredientes;-48950.91;D00379
+2026-07-27;Unidade A;Aluguel;-14500;D00380
+2026-07-27;Unidade A;Folha;-35840.0;D00381
+2026-07-27;Unidade A;Energia;-4479;D00382
+2026-07-27;Unidade A;Marketing;-1555;D00383
+2026-07-27;Unidade A;Outros;-3738;D00384
+2026-07-27;Unidade A;Tributos;-6663.9;D00385
+2026-07-28;Unidade B;Recebimentos vendas;119165.34;
+2026-07-27;Unidade B;Ingredientes;-65328.49;D00386
+2026-07-27;Unidade B;Aluguel;-18000;D00387
+2026-07-27;Unidade B;Folha;-32480.0;D00388
+2026-07-27;Unidade B;Energia;-5695;D00389
+2026-07-27;Unidade B;Marketing;-2613;D00390
+2026-07-27;Unidade B;Outros;-3082;D00391
+2026-07-27;Unidade B;Tributos;-8819.22;D00392
+2026-07-28;Unidade C;Recebimentos vendas;108475.35;
+2026-07-27;Unidade C;Ingredientes;-61265.97;D00393
+2026-07-27;Unidade C;Aluguel;-12500;D00394
+2026-07-27;Unidade C;Folha;-39200.0;D00395
+2026-07-27;Unidade C;Energia;-4984;D00396
+2026-07-27;Unidade C;Marketing;-2565;D00397
+2026-07-27;Unidade C;Outros;-4102;D00398
+2026-07-27;Unidade C;Tributos;-7821.37;D00399
+2026-08-28;Unidade A;Recebimentos vendas;90685.62;
+2026-08-27;Unidade A;Ingredientes;-48329.73;D00400
+2026-08-27;Unidade A;Aluguel;-14500;D00401
+2026-08-27;Unidade A;Folha;-35840.0;D00402
+2026-08-27;Unidade A;Energia;-5185;D00403
+2026-08-27;Unidade A;Marketing;-1914;D00404
+2026-08-27;Unidade A;Outros;-3379;D00405
+2026-08-27;Unidade A;Tributos;-6543.86;D00406
+2026-08-25;Unidade A;PIX gerente;-918;
+2026-08-28;Unidade B;Recebimentos vendas;111953.04;
+2026-08-27;Unidade B;Ingredientes;-60401.91;D00407
+2026-08-27;Unidade B;Aluguel;-18000;D00408
+2026-08-27;Unidade B;Folha;-32480.0;D00409
+2026-08-27;Unidade B;Energia;-4155;D00410
+2026-08-27;Unidade B;Marketing;-3450;D00411
+2026-08-27;Unidade B;Outros;-3720;D00412
+2026-08-27;Unidade B;Tributos;-8225.87;D00413
+2026-08-25;Unidade B;PIX gerente;-726;
+2026-08-28;Unidade C;Recebimentos vendas;97072.82;
+2026-08-27;Unidade C;Ingredientes;-53178.93;D00414
+2026-08-27;Unidade C;Aluguel;-12500;D00415
+2026-08-27;Unidade C;Folha;-39200.0;D00416
+2026-08-27;Unidade C;Energia;-4081;D00417
+2026-08-27;Unidade C;Marketing;-3267;D00418
+2026-08-27;Unidade C;Outros;-2651;D00419
+2026-08-27;Unidade C;Tributos;-6964.36;D00420
+2026-08-25;Unidade C;PIX gerente;-1214;
+2026-09-28;Unidade A;Recebimentos vendas;89681.64;
+2026-09-27;Unidade A;Ingredientes;-45957.2;D00421
+2026-09-27;Unidade A;Aluguel;-14500;D00422
+2026-09-27;Unidade A;Folha;-35840.0;D00423
+2026-09-27;Unidade A;Energia;-5137;D00424
+2026-09-27;Unidade A;Marketing;-3147;D00425
+2026-09-27;Unidade A;Outros;-2079;D00426
+2026-09-27;Unidade A;Tributos;-6358.77;D00427
+2026-09-28;Unidade B;Recebimentos vendas;108019.83;
+2026-09-27;Unidade B;Ingredientes;-59172.33;D00428
+2026-09-27;Unidade B;Aluguel;-18000;D00429
+2026-09-27;Unidade B;Folha;-32480.0;D00430
+2026-09-27;Unidade B;Energia;-4785;D00431
+2026-09-27;Unidade B;Marketing;-2892;D00432
+2026-09-27;Unidade B;Outros;-2931;D00433
+2026-09-27;Unidade B;Tributos;-7984.61;D00434
+2026-09-28;Unidade C;Recebimentos vendas;114167.36;
+2026-09-27;Unidade C;Ingredientes;-63860.58;D00435
+2026-09-27;Unidade C;Aluguel;-12500;D00436
+2026-09-27;Unidade C;Folha;-39200.0;D00437
+2026-09-27;Unidade C;Energia;-3676;D00438
+2026-09-27;Unidade C;Marketing;-3140;D00439
+2026-09-27;Unidade C;Outros;-3227;D00440
+2026-09-27;Unidade C;Tributos;-8154.83;D00441
+2026-10-28;Unidade A;Recebimentos vendas;83707.21;
+2026-10-27;Unidade A;Ingredientes;-43971.74;D00442
+2026-10-27;Unidade A;Aluguel;-14500;D00443
+2026-10-27;Unidade A;Folha;-35840.0;D00444
+2026-10-27;Unidade A;Energia;-5092;D00445
+2026-10-27;Unidade A;Marketing;-3372;D00446
+2026-10-27;Unidade A;Outros;-4404;D00447
+2026-10-27;Unidade A;Tributos;-6050.26;D00448
+2026-10-28;Unidade B;Recebimentos vendas;109117.23;
+2026-10-27;Unidade B;Ingredientes;-60098.83;D00449
+2026-10-27;Unidade B;Aluguel;-18000;D00450
+2026-10-27;Unidade B;Folha;-32480.0;D00451
+2026-10-27;Unidade B;Energia;-5333;D00452
+2026-10-27;Unidade B;Marketing;-2248;D00453
+2026-10-27;Unidade B;Outros;-3801;D00454
+2026-10-27;Unidade B;Tributos;-8149.88;D00455
+2026-10-28;Unidade C;Recebimentos vendas;101496.28;
+2026-10-27;Unidade C;Ingredientes;-56601.51;D00456
+2026-10-27;Unidade C;Aluguel;-12500;D00457
+2026-10-27;Unidade C;Folha;-39200.0;D00458
+2026-10-27;Unidade C;Energia;-4042;D00459
+2026-10-27;Unidade C;Marketing;-1915;D00460
+2026-10-27;Unidade C;Outros;-2133;D00461
+2026-10-27;Unidade C;Tributos;-7295.24;D00462
+2026-11-28;Unidade A;Recebimentos vendas;88150.18;
+2026-11-27;Unidade A;Ingredientes;-45783.38;D00463
+2026-11-27;Unidade A;Aluguel;-14500;D00464
+2026-11-27;Unidade A;Folha;-35840.0;D00465
+2026-11-27;Unidade A;Energia;-5737;D00466
+2026-11-27;Unidade A;Marketing;-3227;D00467
+2026-11-27;Unidade A;Outros;-3477;D00468
+2026-11-27;Unidade A;Tributos;-6327.73;D00469
+2026-11-28;Unidade B;Recebimentos vendas;109057.47;
+2026-11-27;Unidade B;Ingredientes;-59423.09;D00470
+2026-11-27;Unidade B;Aluguel;-18000;D00471
+2026-11-27;Unidade B;Folha;-32480.0;D00472
+2026-11-27;Unidade B;Energia;-5699;D00473
+2026-11-27;Unidade B;Marketing;-3411;D00474
+2026-11-27;Unidade B;Outros;-3112;D00475
+2026-11-27;Unidade B;Tributos;-8142.39;D00476
+2026-11-28;Unidade C;Recebimentos vendas;94130.35;
+2026-11-27;Unidade C;Ingredientes;-52730.12;D00477
+2026-11-27;Unidade C;Aluguel;-12500;D00478
+2026-11-27;Unidade C;Folha;-39200.0;D00479
+2026-11-27;Unidade C;Energia;-5189;D00480
+2026-11-27;Unidade C;Marketing;-2296;D00481
+2026-11-27;Unidade C;Outros;-2183;D00482
+2026-11-27;Unidade C;Tributos;-6810.6;D00483
